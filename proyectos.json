@@ -44,7 +44,13 @@
     {"nombre": "Autopista al Mar 2", "mes": "Octubre 2026"},
     {"nombre": "Popayán - Santander de Quilichao", "mes": "Octubre 2026"},
     {"nombre": "Ruta del Sol - _Sector 3", "mes": "Octubre 2026"},
-    {"nombre": "Troncal del Magdalena Sabana de Torres - Curumaní C2", "mes": "Octubre 2026"}
+    {"nombre": "Troncal del Magdalena Sabana de Torres - Curumaní C2", "mes": "Octubre 2026"},
+
+    {"nombre": "Desarrollo vial del Oriente de Medellin DEVIMED", "mes": "Noviembre 2026"},
+    {"nombre": "IP Cambao Manizales", "mes": "Noviembre 2026"},
+    {"nombre": "IP Chirajara - Fundadores", "mes": "Noviembre 2026"},
+    {"nombre": "Villavicencio - Yopal", "mes": "Noviembre 2026"}
+
 
 
 
